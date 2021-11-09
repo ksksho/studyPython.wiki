@@ -39,4 +39,6 @@ $ conda info -e
 // 仮想環境の作成
 $ conda create -n 環境名 python
 $ conda create -n 環境名 python=バージョン
+// 仮想環境の使用
+$ conda activate [env_name]
 ```
