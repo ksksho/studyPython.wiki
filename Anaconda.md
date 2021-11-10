@@ -36,9 +36,15 @@ $ conda list -n 環境名
 ```
 // 仮想環境の確認
 $ conda info -e
+// 仮想環境の削除
+$ conda remove -n [env_name] --all
 // 仮想環境の作成
-$ conda create -n 環境名 python
-$ conda create -n 環境名 python=バージョン
+$ conda create -n 環境名 python jupyter
+$ conda create -n 環境名 python=バージョン jupyter
 // 仮想環境の使用
 $ conda activate [env_name]
+// jupyterに反映
+$ conda install jupyter
+$ ipython kernel install --user --name=[env_name]
+$ conda deactivate
 ```
