@@ -45,6 +45,7 @@ $ conda create -n 環境名 python=バージョン jupyter
 $ conda activate [env_name]
 // jupyterに反映
 $ conda install jupyter
+$ conda install -c conda-forge jupyterlab
 $ ipython kernel install --user --name=[env_name]
 // 再起動
 $ conda deactivate
