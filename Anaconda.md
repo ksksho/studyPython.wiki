@@ -51,3 +51,16 @@ $ conda deactivate
 $ conda activate [env_name]
 $ jupyter lab
 ```
+
+## アンインストール
+アンインストール手順
+```
+$ conda install anaconda-clean
+$ anaconda-clean --yes
+// 手動でPythonのアンインストールも行う
+```
+アンインストール後にコマンドプロンプトが開けなくなってしまう場合がある．その場合は以下を実行．
+```
+$ Reg Delete "HKCU\Software\Microsoft\Command Processor" /v AutoRun /f
+```
+[Anacondaアンインストール後にcmdが起動しない](https://qiita.com/migihidari/items/9a07883f6ce03d6fd9c6)
